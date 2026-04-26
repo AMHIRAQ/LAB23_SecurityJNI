@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Verifications de securite"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvRoot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Root : ..."
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:background="#EEEEEE" />
+
+        <TextView
+            android:id="@+id/tvEmulator"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Emulateur : ..."
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:layout_marginTop="4dp"
+            android:background="#EEEEEE" />
+
+        <TextView
+            android:id="@+id/tvDebugger"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Debugger : ..."
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:layout_marginTop="4dp"
+            android:background="#EEEEEE" />
+
+        <TextView
+            android:id="@+id/tvChecksum"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Checksum : ..."
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:layout_marginTop="4dp"
+            android:background="#EEEEEE" />
+
+        <TextView
+            android:id="@+id/tvReport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rapport : ..."
+            android:textSize="14sp"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"
+            android:background="#FFF9C4" />
+
+        <Button
+            android:id="@+id/btnRefresh"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Relancer les verifications"
+            android:layout_marginTop="12dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tester un mot de passe"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Entrer un mot de passe"
+            android:inputType="textPassword" />
+
+        <Button
+            android:id="@+id/btnCheckPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Evaluer la force"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvPasswordScore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Score : ..."
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:background="#C8E6C9" />
+
+    </LinearLayout>
+</ScrollView>
